@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Helvetica Neue", "Arial", sans-serif;
+  --font-body: "Helvetica Neue", "Arial", sans-serif;
+  
+  --color-primary: #0F766E;
+  --color-secondary: #34D399;
+  --color-accent: #FACC15;
+  --color-danger: #EF4444;
+  --color-warning: #F59E0B;
+  --color-success: #10B981;
+  --color-background: #F8FAFC;
+  --color-bg-frame: #F0F4F4;
+  --color-card: #FFFFFF;
+  --color-text-main: #1F2937;
+  --color-text-muted: #6B7280;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-frame text-text-main font-sans antialiased;
+  }
+}
+
+.sleek-card {
+  @apply bg-card border border-slate-200 rounded-xl overflow-hidden shadow-sm transition-shadow hover:shadow-md;
+}
+
+.sleek-balance-card {
+  @apply bg-primary text-white p-4 rounded-2xl shadow-xl shadow-primary/20;
+}
+
+.ai-bubble-sleek {
+  @apply bg-accent p-3 rounded-xl text-[11px] font-semibold text-text-main shadow-sm border-none;
+}
+
+.sleek-button {
+  @apply px-4 py-2 rounded-xl border border-slate-200 bg-white text-[11px] font-bold text-text-muted hover:border-primary hover:text-primary transition-all;
+}
+
+.sleek-button-primary {
+  @apply bg-primary text-white border-primary hover:bg-emerald-900;
+}
+
+.tab-bar-sleek {
+  @apply bg-white border-t border-slate-200 h-16 px-4 flex items-center justify-around;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Phone Frame wrapper for the app */
+.phone-container {
+  @apply relative max-w-[320px] mx-auto h-[640px] bg-white border-[12px] border-black rounded-[40px] shadow-2xl overflow-hidden my-8;
+}
+
